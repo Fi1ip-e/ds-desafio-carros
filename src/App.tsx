@@ -1,8 +1,9 @@
+import Catalog from "./routes/Catalog"
 
 function App() {
 
   return (
-    <h1>Inicio de projeto</h1>
+    <Catalog />
   )
 }
 

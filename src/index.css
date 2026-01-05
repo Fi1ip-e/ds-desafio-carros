@@ -1,6 +1,23 @@
+
+:root {
+  --bg-color-primary: #3C9AF0;
+  --bg-color-secundary: #FFFFFF;
+  --bg-color-tertiary: #C8C8C8;
+
+  --text-color-primary: #5E5E5E;
+  --text-color-secudary:#3C9AF0;
+  --text-color-tertiary: #FFFFFF;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
   font-family: "Roboto", sans-serif;
+}
+
+.ct-container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
 }
