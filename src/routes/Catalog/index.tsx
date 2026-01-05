@@ -1,8 +1,7 @@
 import CardCar from '../../components/cardCar';
+import Footer from '../../components/Footer';
 import Header from '../../components/Header';
 import './styles.css';
-
-
 
 export default function Catalog() {
     return (
@@ -15,6 +14,7 @@ export default function Catalog() {
                         <CardCar />
                     </section>
             </main>
+            <Footer />
         </>
     );
 }

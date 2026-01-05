@@ -1,13 +1,10 @@
-import carImg from '../../assets/car.png';
 import './styles.css';
 
-
-export default function Card() {
+export default function Footer() {
     return (
-        <div className="ct-card">
-            <img src={carImg} alt="carro"/>
-            <h3>Audi Supra TT</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cupiditate, nisi</p>
-        </div>
+        <footer>
+            <p>@dscarrostop</p>
+            <p>Rua da Pipoca, 150</p>
+        </footer>
     );
 }
