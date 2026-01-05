@@ -1,0 +1,14 @@
+.card-comment {
+    max-width: 960px;
+    margin-bottom: 25px;
+    padding: 25px 20px;
+    display: flex;
+
+    border: 1px solid var(--bg-color-primary);
+    border-radius: 12px;
+    background-color: var(--bg-color-secundary);
+}
+.card-comment p {
+    font-size: 16px;
+    color: var(--text-color-secudary);
+}
